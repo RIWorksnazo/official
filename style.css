@@ -1620,3 +1620,15 @@ s
     font-size: 40px;
     cursor: pointer;
 }
+
+/* NEWSの記事への直接移動 */
+
+.news-item {
+    scroll-margin-top: 110px;
+}
+
+@media (max-width: 900px) {
+    .news-item {
+        scroll-margin-top: 90px;
+    }
+}
