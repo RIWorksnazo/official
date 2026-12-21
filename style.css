@@ -1601,7 +1601,7 @@ s
 
 /* 拡大画像 */
 
-#modalImage {
+#imageModal #modalImage {
     max-width: 90vw;
     max-height: 90vh;
     width: auto;
