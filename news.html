@@ -12,6 +12,11 @@
 
 </head>
 
+<div id="imageModal" onclick="closeImage()">
+    <span class="image-close">×</span>
+    <img id="modalImage" alt="拡大画像">
+</div>
+
 <body>
 
 <!-- 背景 -->
@@ -55,6 +60,56 @@
   </div>
 
   <div class="news-list">
+
+    <div class="news-item">
+
+      <div class="news-date">
+        2026.11.15
+      </div>
+
+      <h3>
+        東京最宴祭3に出展決定！
+      </h3>
+
+      <p>
+        12/12.13に街ハック！本社で開催される、東京最宴祭3にRI:Works出展が決定しました！<br>
+        <br>
+      </p>
+    
+    </div>
+
+
+    <div class="news-item">
+
+      <div class="news-date">
+        2026.11.1
+      </div>
+
+      <h3>
+        ナゾトキマーケット2026に出展決定！
+      </h3>
+
+      <img src="nazoma2026.png" class="news-image" alt="ナゾトキマーケット2026" onclick="openImage(this)">
+
+      <p>
+        11/7.8に東京ドームシティプリズムホールで開催される、ナゾトキマーケット2026にRI:Worksの出展が決定しました！<br>
+        <br>
+      </p>
+
+      <div class="member-role">
+        <a href="https://www.scrapmagazine.com/s/nazomarket/booth/booth.html?no=no91&view=1797579193" target="_blank">
+          公式ページ
+        </a>
+      </div>
+
+
+      <p>
+        <br>
+        新作持ち帰り謎や既存の持ち帰り謎の販売を予定しています！<br>
+        皆様のお越しをお待ちしております！
+      </p>
+
+    </div>
 
     <div class="news-item">
 
@@ -205,6 +260,23 @@ function toggleMenu(){
     }
 
 }
+
+function openImage(img) {
+    document.getElementById("modalImage").src = img.src;
+    document.getElementById("imageModal").style.display = "flex";
+    document.body.style.overflow = "hidden";
+}
+
+function closeImage() {
+    document.getElementById("imageModal").style.display = "none";
+    document.body.style.overflow = "";
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeImage();
+    }
+});
 
 </script>
 
