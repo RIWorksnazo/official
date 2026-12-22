@@ -1632,3 +1632,27 @@ s
         scroll-margin-top: 90px;
     }
 }
+
+/* ハンバーガーメニューのMENU表記 */
+
+.hamburger::before {
+    content: "MENU";
+
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1;
+
+    color: #18354a;
+}
+
+/* メニューを開いたときは非表示 */
+
+.hamburger.open::before {
+    display: none;
+}
